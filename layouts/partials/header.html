@@ -1,0 +1,11 @@
+<header class="site-header">
+  <a class="brand" href="{{ site.Home.RelPermalink }}">
+    <img src="/images/logo_white2.png" alt="Glory Noodle 永荣面厂">
+  </a>
+  <nav>
+    {{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
+    {{ range site.Languages }}{{ if ne .Lang site.Language.Lang }}{{ $l := .Lang }}
+      {{ with $.Translations }}{{ range . }}{{ if eq .Language.Lang $l }}<a class="lang" href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>{{ end }}{{ end }}{{ else }}<a class="lang" href="{{ if eq $l "zh" }}/zh/{{ else }}/{{ end }}">{{ .LanguageName }}</a>{{ end }}
+    {{ end }}{{ end }}
+  </nav>
+</header>

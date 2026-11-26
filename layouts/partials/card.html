@@ -1,0 +1,4 @@
+<a class="card" href="{{ .RelPermalink }}">
+  {{ with .Params.image }}<img src="/images/{{ . }}" alt="{{ $.Title }}" loading="lazy">{{ end }}
+  <h3>{{ .Title }}</h3><p>{{ .Params.description }}</p><small>{{ .Params.case }}</small>
+</a>

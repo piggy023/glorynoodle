@@ -1,0 +1,17 @@
+{{- $t := .Get 0 -}}{{- $zh := eq site.Language.Lang "zh" -}}
+<form class="wp-form" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
+  <label>{{ if $zh }}您的名字{{ else }}Your name{{ end }}<input name="name" required autocomplete="name"></label>
+  <label>{{ if $zh }}电子邮箱{{ else }}Your email{{ end }}<input type="email" name="email" required autocomplete="email"></label>
+  {{ if eq $t "order" }}
+  <label>{{ if $zh }}电话号码{{ else }}Your Phone number{{ end }}<input type="tel" name="phone" required></label>
+  {{ $opts := slice "Wonton Noodle" "Cantonese Chow Mein" "Shanghai Noodle" "Crispy Fried Noodle" "Egg Roll Wrapper" "Wonton Wrapper" "Dumpling Wrapper" }}
+  {{ if $zh }}{{ $opts = slice "云吞面" "广东炒面" "上海炒面" "上海白面" "油酥炸面" "春卷皮" "云吞皮" "饺子皮" }}{{ end }}
+  {{ range $n := slice 1 2 }}
+  <label>{{ if $zh }}产品{{ else }}Product {{ end }}{{ $n }}{{ if gt $n 1 }} ({{ if $zh }}可选{{ else }}optional{{ end }}){{ else }}{{ end }}
+    <select name="product{{ $n }}" {{ if eq $n 1 }}required{{ end }}><option value=""></option>{{ range $opts }}<option>{{ . }}</option>{{ end }}</select></label>
+  <label>{{ if $zh }}数量（箱）{{ else }}Quantity (cases){{ end }}<input type="number" name="qty{{ $n }}" min="0" max="99" {{ if eq $n 1 }}required{{ end }}></label>
+  {{ end }}
+  {{ end }}
+  <label>{{ if $zh }}留言{{ else }}Your message{{ end }}<textarea name="message" rows="4"></textarea></label>
+  <button class="btn" type="submit">{{ if $zh }}提交{{ else }}Submit{{ end }}</button>
+</form>

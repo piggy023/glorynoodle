@@ -1,0 +1,70 @@
+baseURL = "https://www.glorynoodle.com/"
+title = "Glory Noodle Manufacturing | 永荣面厂"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  address = "221 AVE D S, Saskatoon, SK S7M 1P8"
+  phones = ["(306) 291-9227", "(306) 652-7936"]
+  orderPhone = "306-652-7936"
+  orderPhoneTel = "+13066527936"
+
+[languages]
+  [languages.en]
+    languageCode = "en-CA"
+    languageName = "EN"
+    contentDir = "content/en"
+    weight = 1
+    [languages.en.params]
+      tagline = "Fresh Asian noodles supplier"
+    [[languages.en.menus.main]]
+      name = "Products"
+      pageRef = "/products"
+      weight = 1
+    [[languages.en.menus.main]]
+      name = "Order"
+      pageRef = "/order"
+      weight = 2
+    [[languages.en.menus.main]]
+      name = "Gallery"
+      pageRef = "/gallery"
+      weight = 3
+    [[languages.en.menus.main]]
+      name = "About"
+      pageRef = "/about"
+      weight = 4
+    [[languages.en.menus.main]]
+      name = "Contact"
+      pageRef = "/contact"
+      weight = 5
+  [languages.zh]
+    languageCode = "zh-CN"
+    languageName = "中文"
+    contentDir = "content/zh"
+    weight = 2
+    [languages.zh.params]
+      tagline = "新鲜亚洲面条供应商"
+    [[languages.zh.menus.main]]
+      name = "产品"
+      pageRef = "/products"
+      weight = 1
+    [[languages.zh.menus.main]]
+      name = "下单"
+      pageRef = "/order"
+      weight = 2
+    [[languages.zh.menus.main]]
+      name = "美食秀"
+      pageRef = "/gallery"
+      weight = 3
+    [[languages.zh.menus.main]]
+      name = "关于"
+      pageRef = "/about"
+      weight = 4
+    [[languages.zh.menus.main]]
+      name = "联系我们"
+      pageRef = "/contact"
+      weight = 5

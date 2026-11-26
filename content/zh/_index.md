@@ -1,0 +1,15 @@
+---
+title: "首页｜永荣面厂"
+description: "萨斯卡通新鲜亚洲面条供应商"
+hero_title: "促销优惠"
+hero_text: "即日起，萨斯卡通市内所有餐馆可享受各种面产品免费送货上门！（任何产品数量满两箱起）"
+hero_button: "立即下单"
+hero_image: "egg_noodles.jpg"
+products_title: "定制各种型号鲜面"
+products_text: "定制各种型号新鲜面条、云吞皮、饺子皮、春卷皮"
+contact_title: "联系我们"
+hours: "营业时间：周一至周四 9:00 am ～5:00 pm"
+address_title: "永荣面厂地址"
+about_text: "阳光孕育了萨省的麦田，使这里成为加拿大的“产粮之篮”，永荣面厂采用中国传统面食制造工艺，将北美最好的小麦加工成中国面产品，让中国美食在这片土地广为传播"
+about_image: "noodle_corp.jpg"
+---

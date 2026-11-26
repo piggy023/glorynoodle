@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section class="hero">
+  <div><h1>{{ .Params.hero_title }}</h1><p>{{ .Params.hero_text }}</p>
+    <a class="btn" href="tel:{{ site.Params.orderPhoneTel }}">{{ .Params.hero_button }}</a></div>
+  <img src="/images/{{ .Params.hero_image }}" alt="">
+</section>
+<section class="page"><h2>{{ .Params.products_title }}</h2><p>{{ .Params.products_text }}</p>
+  <div class="grid">{{ range (site.GetPage "/products").Pages.ByWeight }}{{ partial "card.html" . }}{{ end }}</div></section>
+<section class="page contact"><h2>{{ .Params.contact_title }}</h2>
+  <p>{{ .Params.hours }}</p><h3>{{ .Params.address_title }}</h3>
+  <p>{{ site.Params.address }}<br>{{ delimit site.Params.phones " · " }}</p></section>
+<section class="page about-blurb"><img src="/images/{{ .Params.about_image }}" alt=""><p><em>{{ .Params.about_text }}</em></p></section>
+{{ end }}

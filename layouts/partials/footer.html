@@ -1,0 +1,7 @@
+<footer class="site-footer">
+  <div><strong>{{ site.Title }}</strong><br>{{ site.Params.tagline }}</div>
+  <div><a href="{{ (site.GetPage "/about").RelPermalink }}">{{ i18n "history" }}</a><br>
+       <a href="{{ (site.GetPage "/order").RelPermalink }}">{{ i18n "orderOnline" }}</a><br>
+       <a href="{{ (site.GetPage "/contact").RelPermalink }}">{{ i18n "contact" }}</a></div>
+  <div>{{ site.Params.address }}<br>{{ range site.Params.phones }}{{ . }}<br>{{ end }}</div>
+</footer>

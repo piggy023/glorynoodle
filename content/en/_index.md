@@ -1,0 +1,15 @@
+---
+title: "Glory Noodle Manufacturing | 永荣面厂"
+description: "Fresh Asian noodles supplier in Saskatoon, Saskatchewan"
+hero_title: "GRAND SALE"
+hero_text: "Glory Noodle Manufacturing provides FREE DELIVERY of all kind of noodle in Saskatoon urban area (for any products, minimum order of 2 cases)."
+hero_button: "Order Now"
+hero_image: "egg_noodles.jpg"
+products_title: "CUSTOMIZED ALL TYPE OF NOODLES"
+products_text: "Customized any type of fresh noodles: Ramen, Wonton Wrappers, Dumplings Wrappers, Egg Roll Wrappers"
+contact_title: "CONTACT US"
+hours: "Business Hours: 9:00 am ~ 5:00 pm, Monday to Thursday."
+address_title: "Our Address"
+about_text: "Saskatchewan is known as the 'Breadbasket of the World' because of so much wheat is grown and sold all over the world. Customers around the world count on Canadian wheat for its superior quality."
+about_image: "noodle_corp.jpg"
+---

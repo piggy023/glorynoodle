@@ -1,0 +1,6 @@
+{{ define "main" }}
+<article class="page product"><h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <p><a class="btn" href="tel:{{ site.Params.orderPhoneTel }}">{{ i18n "orderNow" }}</a></p>
+</article>
+{{ end }}
