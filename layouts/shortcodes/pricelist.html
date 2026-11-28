@@ -1,0 +1,24 @@
+{{- $zh := eq site.Language.Lang "zh" -}}
+<div class="pricelist">
+  <h2 class="pl-title">{{ if $zh }}永荣面厂产品目录{{ else }}Glory Noodle Products Catalog{{ end }}</h2>
+  <div class="pl-scroll">
+  <table>
+    <thead><tr>
+      <th>{{ if $zh }}产品种类 Product{{ else }}Product 产品种类{{ end }}</th>
+      <th>{{ if $zh }}型号 Model{{ else }}Model 型号{{ end }}</th>
+      <th>{{ if $zh }}规格 Size{{ else }}Size规格{{ end }}</th>
+    </tr></thead>
+    <tbody>
+    {{ range site.Data.pricelist }}
+      <tr>
+        <td>{{ if $zh }}{{ .zh }}（{{ .en }}）{{ else }}{{ .en }}（{{ .zh }}）{{ end }}</td>
+        <td class="c">{{ .model }}</td>
+        <td class="c">{{ .size }}</td>
+      </tr>
+    {{ end }}
+    </tbody>
+  </table>
+  </div>
+  <p class="pl-phone">{{ if $zh }}请联系电话{{ else }}Please call Phone Number{{ end }}: <a href="tel:{{ site.Params.orderPhoneTel }}">(306)652-7936</a></p>
+  <p class="pl-note">{{ if $zh }}产品价格最终解释权归本公司所有{{ else }}The company has the final right to interpret the product price{{ end }}</p>
+</div>

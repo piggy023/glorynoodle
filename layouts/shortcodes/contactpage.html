@@ -1,0 +1,45 @@
+{{- $zh := eq site.Language.Lang "zh" -}}
+{{- $map := "https://www.google.com/maps/search/?api=1&query=221+Ave+D+S+Saskatoon+SK+S7M+1P8" -}}
+<div class="location">
+  <h1>{{ if $zh }}如何找到我们{{ else }}How to Find Us{{ end }}</h1>
+  <p class="loc-intro">{{ if $zh }}欢迎莅临永荣面厂，或致电联系我们。{{ else }}Welcome to Glory Noodle. Visit us at the factory or give us a call.{{ end }}</p>
+
+  <figure class="loc-hero">
+    <img src="/images/noodle_corp.jpg" alt="Glory Noodle Manufacturing">
+    <figcaption>{{ if $zh }}永荣面厂{{ else }}Our Place{{ end }}</figcaption>
+  </figure>
+
+  <section>
+    <h2>{{ if $zh }}地址{{ else }}Address{{ end }}</h2>
+    <p>{{ site.Params.address }}</p>
+    <p><a href="{{ $map }}" target="_blank" rel="noopener">{{ if $zh }}在谷歌地图中打开{{ else }}Open in Google Maps{{ end }}</a></p>
+  </section>
+
+  <section>
+    <h2>{{ if $zh }}联系方式{{ else }}Contact{{ end }}</h2>
+    <p>{{ if $zh }}电话{{ else }}Phone{{ end }}: <a href="tel:+13062919227">(306) 291-9227</a><br>
+       {{ if $zh }}电话{{ else }}Phone{{ end }}: <a href="tel:{{ site.Params.orderPhoneTel }}">(306) 652-7936</a><br>
+       {{ if $zh }}电子邮箱{{ else }}Email{{ end }}: <a href="mailto:info@glorynoodle.com">info@glorynoodle.com</a></p>
+  </section>
+
+  <section>
+    <h2>{{ if $zh }}营业时间{{ else }}Opening Hours{{ end }}</h2>
+    <ul class="hours">
+      {{ if $zh }}
+      <li><span>周一</span><span>9:00 am ~ 5:00 pm</span></li>
+      <li><span>周二</span><span>9:00 am ~ 5:00 pm</span></li>
+      <li><span>周三</span><span>9:00 am ~ 5:00 pm</span></li>
+      <li><span>周四</span><span>9:00 am ~ 5:00 pm</span></li>
+      <li><span>周五 - 周日</span><span>休息</span></li>
+      {{ else }}
+      <li><span>Monday</span><span>9:00 am ~ 5:00 pm</span></li>
+      <li><span>Tuesday</span><span>9:00 am ~ 5:00 pm</span></li>
+      <li><span>Wednesday</span><span>9:00 am ~ 5:00 pm</span></li>
+      <li><span>Thursday</span><span>9:00 am ~ 5:00 pm</span></li>
+      <li><span>Friday - Sunday</span><span>Closed</span></li>
+      {{ end }}
+    </ul>
+  </section>
+
+  <p><a class="btn" href="tel:{{ site.Params.orderPhoneTel }}">{{ i18n "orderNow" }}</a></p>
+</div>

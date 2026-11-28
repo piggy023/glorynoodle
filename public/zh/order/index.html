@@ -21,27 +21,161 @@
   </nav>
 </header>
 
-  <main><article class="page"><h1>下单</h1><p>请填写订单信息</p>
-<form class="wp-form" method="POST" action="https://formspree.io/f/YOUR_FORM_ID">
-  <label>您的名字<input name="name" required autocomplete="name"></label>
-  <label>电子邮箱<input type="email" name="email" required autocomplete="email"></label>
-  
-  <label>电话号码<input type="tel" name="phone" required></label>
-  
-  
-  
-  <label>产品1
-    <select name="product1" required><option value=""></option><option>云吞面</option><option>广东炒面</option><option>上海炒面</option><option>上海白面</option><option>油酥炸面</option><option>春卷皮</option><option>云吞皮</option><option>饺子皮</option></select></label>
-  <label>数量（箱）<input type="number" name="qty1" min="0" max="99" required></label>
-  
-  <label>产品2 (可选)
-    <select name="product2" ><option value=""></option><option>云吞面</option><option>广东炒面</option><option>上海炒面</option><option>上海白面</option><option>油酥炸面</option><option>春卷皮</option><option>云吞皮</option><option>饺子皮</option></select></label>
-  <label>数量（箱）<input type="number" name="qty2" min="0" max="99" ></label>
-  
-  
-  <label>留言<textarea name="message" rows="4"></textarea></label>
-  <button class="btn" type="submit">提交</button>
-</form>
+  <main><article class="page"><h1>下单</h1><div class="pricelist">
+  <h2 class="pl-title">永荣面厂产品目录</h2>
+  <div class="pl-scroll">
+  <table>
+    <thead><tr>
+      <th>产品种类 Product</th>
+      <th>型号 Model</th>
+      <th>规格 Size</th>
+    </tr></thead>
+    <tbody>
+    
+      <tr>
+        <td>油炸酥面（CFN）</td>
+        <td class="c">#1</td>
+        <td class="c">5 LBS</td>
+      </tr>
+    
+      <tr>
+        <td>油炸酥面（CFN）</td>
+        <td class="c">#1</td>
+        <td class="c">1 Case (5 x 5 LBS)</td>
+      </tr>
+    
+      <tr>
+        <td>油炸酥面（CFN）</td>
+        <td class="c">#3</td>
+        <td class="c">5 LBS</td>
+      </tr>
+    
+      <tr>
+        <td>油炸酥面（CFN）</td>
+        <td class="c">#3</td>
+        <td class="c">1 Case (5 x 5 LBS)</td>
+      </tr>
+    
+      <tr>
+        <td>上海粗炒面（Shanghai Noodles）</td>
+        <td class="c"></td>
+        <td class="c">8 LBS</td>
+      </tr>
+    
+      <tr>
+        <td>上海粗炒面（Shanghai Noodles）</td>
+        <td class="c"></td>
+        <td class="c">1 Case (5 x 8 LBS)</td>
+      </tr>
+    
+      <tr>
+        <td>上海白面（Shanghai Noodles）</td>
+        <td class="c"></td>
+        <td class="c">5 LBS</td>
+      </tr>
+    
+      <tr>
+        <td>上海白面（Shanghai Noodles）</td>
+        <td class="c"></td>
+        <td class="c">1 Case (5 x 5 LBS)</td>
+      </tr>
+    
+      <tr>
+        <td>云吞面（Wonton Noodles）</td>
+        <td class="c">#1/ #2</td>
+        <td class="c">5 LBS</td>
+      </tr>
+    
+      <tr>
+        <td>云吞面（Wonton Noodles）</td>
+        <td class="c">#1/ #2</td>
+        <td class="c">1 Case (6 x 5 LBS)</td>
+      </tr>
+    
+      <tr>
+        <td>春卷皮（Egg Roll Wrappers）</td>
+        <td class="c">Regular(普装)</td>
+        <td class="c">1 LB Bag</td>
+      </tr>
+    
+      <tr>
+        <td>春卷皮（Egg Roll Wrappers）</td>
+        <td class="c">Regular(普装)</td>
+        <td class="c">1 Case (36 x 1 LB)</td>
+      </tr>
+    
+      <tr>
+        <td>春卷皮（Egg Roll Wrappers）</td>
+        <td class="c">Deluxe(精装)</td>
+        <td class="c">1 Case (36 x 1 LB)</td>
+      </tr>
+    
+      <tr>
+        <td>云吞皮（Wonton Wrappers）</td>
+        <td class="c">#60</td>
+        <td class="c">1 Case (36 x 1 LB)</td>
+      </tr>
+    
+      <tr>
+        <td>云吞皮（Wonton Wrappers）</td>
+        <td class="c">#65</td>
+        <td class="c">1 Case (36 x 1 LB)</td>
+      </tr>
+    
+      <tr>
+        <td>云吞皮（Wonton Wrappers）</td>
+        <td class="c">#70</td>
+        <td class="c">1 Case (36 x 1 LB)</td>
+      </tr>
+    
+      <tr>
+        <td>云吞皮（Wonton Wrappers）</td>
+        <td class="c"></td>
+        <td class="c">1 LB Bag</td>
+      </tr>
+    
+      <tr>
+        <td>饺子皮（Dumpling Wrappers）</td>
+        <td class="c"></td>
+        <td class="c">1 Case (27 x 1 LB)</td>
+      </tr>
+    
+      <tr>
+        <td>饺子皮（Dumpling Wrappers）</td>
+        <td class="c"></td>
+        <td class="c">1 LB Bag</td>
+      </tr>
+    
+      <tr>
+        <td>广东炒面（Cantonese Noodles）</td>
+        <td class="c">#1/ #2</td>
+        <td class="c">5 LBS</td>
+      </tr>
+    
+      <tr>
+        <td>广东炒面（Cantonese Noodles）</td>
+        <td class="c">#1/ #2</td>
+        <td class="c">1 Case (4 x 5 LB)</td>
+      </tr>
+    
+      <tr>
+        <td>猪肉馅云吞（Wontons (Pork)）</td>
+        <td class="c"></td>
+        <td class="c">1 PK</td>
+      </tr>
+    
+      <tr>
+        <td>鸡肉馅云吞（Wontons (Chicken)）</td>
+        <td class="c"></td>
+        <td class="c">1 PK</td>
+      </tr>
+    
+    </tbody>
+  </table>
+  </div>
+  <p class="pl-phone">请联系电话: <a href="tel:&#43;13066527936">(306)652-7936</a></p>
+  <p class="pl-note">产品价格最终解释权归本公司所有</p>
+</div>
 
 </article></main>
   <footer class="site-footer">

@@ -1,0 +1,163 @@
+[
+ {
+  "en": "CFN",
+  "zh": "油炸酥面",
+  "model": "#1",
+  "size": "5 LBS",
+  "price": "17.50"
+ },
+ {
+  "en": "CFN",
+  "zh": "油炸酥面",
+  "model": "#1",
+  "size": "1 Case (5 x 5 LBS)",
+  "price": "75.00"
+ },
+ {
+  "en": "CFN",
+  "zh": "油炸酥面",
+  "model": "#3",
+  "size": "5 LBS",
+  "price": "16.50"
+ },
+ {
+  "en": "CFN",
+  "zh": "油炸酥面",
+  "model": "#3",
+  "size": "1 Case (5 x 5 LBS)",
+  "price": "72.00"
+ },
+ {
+  "en": "Shanghai Noodles",
+  "zh": "上海粗炒面",
+  "model": "",
+  "size": "8 LBS",
+  "price": "11.00"
+ },
+ {
+  "en": "Shanghai Noodles",
+  "zh": "上海粗炒面",
+  "model": "",
+  "size": "1 Case (5 x 8 LBS)",
+  "price": "53.00"
+ },
+ {
+  "en": "Shanghai Noodles",
+  "zh": "上海白面",
+  "model": "",
+  "size": "5 LBS",
+  "price": "12.00"
+ },
+ {
+  "en": "Shanghai Noodles",
+  "zh": "上海白面",
+  "model": "",
+  "size": "1 Case (5 x 5 LBS)",
+  "price": "60.00"
+ },
+ {
+  "en": "Wonton Noodles",
+  "zh": "云吞面",
+  "model": "#1/ #2",
+  "size": "5 LBS",
+  "price": "14.00"
+ },
+ {
+  "en": "Wonton Noodles",
+  "zh": "云吞面",
+  "model": "#1/ #2",
+  "size": "1 Case (6 x 5 LBS)",
+  "price": "79.00"
+ },
+ {
+  "en": "Egg Roll Wrappers",
+  "zh": "春卷皮",
+  "model": "Regular(普装)",
+  "size": "1 LB Bag",
+  "price": "2.50"
+ },
+ {
+  "en": "Egg Roll Wrappers",
+  "zh": "春卷皮",
+  "model": "Regular(普装)",
+  "size": "1 Case (36 x 1 LB)",
+  "price": "62.00"
+ },
+ {
+  "en": "Egg Roll Wrappers",
+  "zh": "春卷皮",
+  "model": "Deluxe(精装)",
+  "size": "1 Case (36 x 1 LB)",
+  "price": "69.00"
+ },
+ {
+  "en": "Wonton Wrappers",
+  "zh": "云吞皮",
+  "model": "#60",
+  "size": "1 Case (36 x 1 LB)",
+  "price": "69.00"
+ },
+ {
+  "en": "Wonton Wrappers",
+  "zh": "云吞皮",
+  "model": "#65",
+  "size": "1 Case (36 x 1 LB)",
+  "price": "62.00"
+ },
+ {
+  "en": "Wonton Wrappers",
+  "zh": "云吞皮",
+  "model": "#70",
+  "size": "1 Case (36 x 1 LB)",
+  "price": "62.00"
+ },
+ {
+  "en": "Wonton Wrappers",
+  "zh": "云吞皮",
+  "model": "",
+  "size": "1 LB Bag",
+  "price": "2.00"
+ },
+ {
+  "en": "Dumpling Wrappers",
+  "zh": "饺子皮",
+  "model": "",
+  "size": "1 Case (27 x 1 LB)",
+  "price": "81.00"
+ },
+ {
+  "en": "Dumpling Wrappers",
+  "zh": "饺子皮",
+  "model": "",
+  "size": "1 LB Bag",
+  "price": "3.50"
+ },
+ {
+  "en": "Cantonese Noodles",
+  "zh": "广东炒面",
+  "model": "#1/ #2",
+  "size": "5 LBS",
+  "price": "12.00"
+ },
+ {
+  "en": "Cantonese Noodles",
+  "zh": "广东炒面",
+  "model": "#1/ #2",
+  "size": "1 Case (4 x 5 LB)",
+  "price": "39.00"
+ },
+ {
+  "en": "Wontons (Pork)",
+  "zh": "猪肉馅云吞",
+  "model": "",
+  "size": "1 PK",
+  "price": "8.50"
+ },
+ {
+  "en": "Wontons (Chicken)",
+  "zh": "鸡肉馅云吞",
+  "model": "",
+  "size": "1 PK",
+  "price": "8.50"
+ }
+]

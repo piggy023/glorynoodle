@@ -23,3 +23,33 @@ nav a{margin-left:1.2rem;text-decoration:none;color:#fff;font-weight:500}nav a:h
 .wp-form input,.wp-form select,.wp-form textarea{padding:.5rem;font:inherit;border:1px solid #ccc;border-radius:4px}
 .about-blurb img{max-width:420px}
 .page img:not(.gallery img){border-radius:6px}
+/* Price list */
+.pricelist{background:#fbbc6d;max-width:900px;margin:0 auto}
+.pl-title{margin:0;padding:1rem;border-bottom:2px solid #fff;text-align:center;background:#f9a971;font-size:clamp(1.3rem,3.5vw,2rem)}
+.pl-scroll{overflow-x:auto}
+.pricelist table{width:100%;border-collapse:collapse;min-width:480px}
+.pricelist th,.pricelist td{border:2px solid #fff;padding:.45rem .7rem}
+.pricelist th{background:#fbbc6d;text-align:center;font-weight:700}
+.pricelist tbody tr:nth-child(odd){background:#f9a971}
+.pricelist tbody tr:nth-child(even){background:#fbbc6d}
+.pricelist td.c{text-align:center}
+.pricelist tr>:first-child{border-left:0}
+.pricelist tr>:last-child{border-right:0}
+.pricelist thead th{border-top:0}
+.pricelist tbody tr:last-child td{border-bottom:0}
+.pl-phone,.pl-note{margin:0;padding:.7rem 1rem;text-align:right;border-top:2px solid #fff}
+.pl-phone{font-size:1.4rem;font-weight:700}
+.pl-phone a{color:inherit;font-weight:700}
+.pl-note{font-size:.9rem}
+/* Contact / location page */
+.location{max-width:760px;margin:0 auto}
+.loc-label{margin:0;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;color:var(--accent);font-weight:700}
+.location h1{margin:.2rem 0 .5rem}
+.loc-intro{font-size:1.1rem;margin-top:0}
+.loc-hero{margin:1.5rem 0}
+.loc-hero img{width:100%;max-height:420px;object-fit:cover;border-radius:10px}
+.loc-hero figcaption{font-size:.9rem;color:#6b5b4b;margin-top:.4rem}
+.location section{margin:1.8rem 0}
+.location h2{margin:0 0 .4rem;font-size:1.3rem}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px solid #eadfd0}
