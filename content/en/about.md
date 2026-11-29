@@ -4,14 +4,16 @@ translationKey: "page-about"
 url: "/about/"
 ---
 
-<p>Saskatchewan is known as the ‘Breadbasket of the World’ because of so much wheat is grown and sold all over the world. Customers around the world count on Canadian wheat for its superior quality. Chinese noodles has more than 2,000 years history. Glory Noodle Manufactory has been working on making Chinese traditional noodles with the best flour in North America. And devote itself to spread Chinese food culture in Saskatchewan. Glory noodle manufacturing is the first and biggest mandarin noodle supplier in Saskatchewan.</p>
+<p>Saskatchewan, proudly known as the “Breadbasket of the World,” is recognized for producing some of the finest wheat in the world. Combining this exceptional local resource with China's 2,000-year-old noodle-making heritage, Glory Noodle Manufactory brings authentic Chinese noodle traditions to Saskatchewan.</p>
 
 <img src="/images/wheat_sask_4.jpg" alt="wheat elevator in Saskatchewan" loading="lazy">
 
 <img src="/images/noodle_corp.jpg" alt="glory noodle manufactring, Mark Wings noodle manufactring corp" loading="lazy">
 
-<p>Glory Noodle Manufacturing Corp, also called Mark Wings Noodle MFG Corp was found in 1979. The founder was from Guangdong, China. He brought the traditional noodle manufacturing technique to Saskatchewan and produced dozens of traditional Chinese noodles like Wonton Noodle, Egg roll wrapper and dumpling wrappers... They have been widely spread and being very popular in Saskatchewan. And these products are still manufactured everyday now.</p>
+<p>Founded in 1979 by an entrepreneur from Guangdong, China, Glory Noodle Manufacturing Corp. (also known as Mark Wings Noodle MFG Corp.) introduced traditional Chinese noodle-making techniques to Saskatchewan. Over the decades, our products have become widely enjoyed throughout the province.</p>
 
-<p>Mr. Mading, the present owner has been running Glory Noodle Manufactory Corp for 5 years. He has renewed the manufacturing devices and introduced a couple of new product lines. The factory produces more than 20 items now and can produce any kind of customized products. Mr. Mading is focus on the quality and productivity of products to help customers enjoy the highest quality noodles at the lowest cost. Glory Noodles Corp grows fast under Mr. Ma's care and Chinese noodles culture is carried forward in North America.</p>
+<p>Today, under the ownership of Mr. Ma, the company continues to grow through modernized equipment, expanded product lines, and customized manufacturing solutions. With more than 20 products, we remain committed to delivering high-quality noodles, efficient production, and excellent value.</p>
 
 <img src="/images/noodle_product.jpeg" alt="fresh ramen" loading="lazy">
+
+<p>Building on more than four decades of experience, Glory Noodle takes pride in connecting Canadian agricultural excellence with Chinese culinary traditions and sharing the authentic taste of Chinese noodles with communities across North America.</p>
