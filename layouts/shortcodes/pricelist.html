@@ -1,6 +1,6 @@
 {{- $zh := eq site.Language.Lang "zh" -}}
 <div class="pricelist">
-  <h2 class="pl-title">{{ if $zh }}永荣面厂产品目录{{ else }}Glory Noodle Products Catalog{{ end }}</h2>
+  <h2 class="pl-title">{{ if $zh }}永荣面厂产品目录及价格表{{ else }}Glory Noodle Catalog and Price List{{ end }}</h2>
   <div class="pl-scroll">
   <table>
     <thead><tr>
@@ -19,6 +19,6 @@
     </tbody>
   </table>
   </div>
-  <p class="pl-phone">{{ if $zh }}请联系电话{{ else }}Please call Phone Number{{ end }}: <a href="tel:{{ site.Params.orderPhoneTel }}">(306)652-7936</a></p>
+  <p class="pl-phone">{{ if $zh }}电话{{ else }}Phone Number{{ end }}: <a href="tel:{{ site.Params.orderPhoneTel }}">(306)652-7936</a></p>
   <p class="pl-note">{{ if $zh }}产品价格最终解释权归本公司所有{{ else }}The company has the final right to interpret the product price{{ end }}</p>
 </div>

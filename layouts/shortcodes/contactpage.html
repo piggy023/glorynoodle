@@ -1,6 +1,7 @@
 {{- $zh := eq site.Language.Lang "zh" -}}
 {{- $map := "https://www.google.com/maps/search/?api=1&query=221+Ave+D+S+Saskatoon+SK+S7M+1P8" -}}
 <div class="location">
+  <p class="loc-label">{{ if $zh }}联系我们{{ else }}Contact{{ end }}</p>
   <h1>{{ if $zh }}如何找到我们{{ else }}How to Find Us{{ end }}</h1>
   <p class="loc-intro">{{ if $zh }}欢迎莅临永荣面厂，或致电联系我们。{{ else }}Welcome to Glory Noodle. Visit us at the factory or give us a call.{{ end }}</p>
 

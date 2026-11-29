@@ -1,6 +1,13 @@
 {{ define "main" }}
-<article class="page product"><h1>{{ .Title }}</h1>
+<article class="page product">
+  <h1>{{ .Title }}</h1>
   {{ .Content }}
   <p><a class="btn" href="tel:{{ site.Params.orderPhoneTel }}">{{ i18n "orderNow" }}</a></p>
+  <hr>
+  {{ $pages := .CurrentSection.Pages.ByWeight }}
+  {{ $next := false }}
+  {{ $self := .RelPermalink }}
+  {{ range $i, $p := $pages }}{{ if eq $p.RelPermalink $self }}{{ if lt (add $i 1) (len $pages) }}{{ $next = index $pages (add $i 1) }}{{ end }}{{ end }}{{ end }}
+  {{ with $next }}<p class="next-product"><a href="{{ .RelPermalink }}">{{ i18n "next" }}: {{ .Title }} →</a></p>{{ end }}
 </article>
 {{ end }}
