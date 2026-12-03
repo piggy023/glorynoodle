@@ -107,3 +107,8 @@ body.lb-open{overflow:hidden}
 .product-photos img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:8px;cursor:zoom-in;display:block}
 .product hr{border:0;border-top:1px solid #eadfd0;margin:2rem 0 1rem}
 .next-product{font-size:1.1rem}
+
+/* Hiring notice on homepage */
+.hiring{margin:1rem 0 1.4rem;padding:.8rem 1rem;background:#fff;border-left:4px solid var(--accent);border-radius:4px;text-align:left}
+.hiring h3{margin:0 0 .3rem;color:var(--accent)}
+.hiring p{margin:0}

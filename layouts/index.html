@@ -1,6 +1,7 @@
 {{ define "main" }}
 <section class="hero">
   <div><h1>{{ .Params.hero_title }}</h1><p>{{ .Params.hero_text }}</p>
+    {{ with .Params.hiring_title }}<div class="hiring"><h3>{{ . }}</h3><p>{{ $.Params.hiring_text }} <a href="{{ (site.GetPage "/contact").RelPermalink }}">{{ $.Params.hiring_contact }}</a></p></div>{{ end }}
     <a class="btn" href="tel:{{ site.Params.orderPhoneTel }}">{{ .Params.hero_button }}</a></div>
   <img src="/images/{{ .Params.hero_image }}" alt="">
 </section>
